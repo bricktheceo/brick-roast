@@ -1,0 +1,7 @@
+{
+  "site_name": "TabTamer",
+  "url": "https://example.com/tabtamer",
+  "audience": "remote workers drowning in browser tabs",
+  "goal": "install the browser extension",
+  "notes": "The product organizes tabs with AI. The landing page says 'AI-powered workspace clustering' but does not address privacy, Chrome tab groups, or show a demo."
+}
